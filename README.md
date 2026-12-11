@@ -1,4 +1,4 @@
-# Bayerl Vision - Sistema de Segurança e Monitoramento Ativo (YOLO11)
+# Sistema de Segurança e Monitoramento Ativo (YOLO11)
 
 Este projeto consiste em um sistema de visão computacional especializado na detecção de empilhadeiras e pedestres para prevenção de colisões em ambientes industriais. Utilizando a arquitetura YOLO11 para segmentação de instâncias, o sistema é capaz de identificar objetos, calcular distâncias em tempo real e disparar alertas visuais de segurança.
 
